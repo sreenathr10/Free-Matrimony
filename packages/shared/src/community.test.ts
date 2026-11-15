@@ -27,6 +27,8 @@ describe('communities', () => {
 
   it('lists sub-castes and searches by alias or sub-caste', () => {
     expect(subCommunitiesFor('HINDU', 'nair')).toContain('Kiriyathil Nair');
+    expect(subCommunitiesFor('HINDU', 'nair')).toContain('Maniyani Nair');
+    expect(subCommunitiesFor('HINDU', 'yadava')).toContain('Maniyani');
     expect(searchCommunities('ezh', 'HINDU')[0].name).toBe('Ezhava');
     expect(searchCommunities('warrier', 'HINDU')[0].name).toBe('Ambalavasi');
     expect(searchCommunities('ipc', 'CHRISTIAN')[0].name).toBe('Pentecostal');

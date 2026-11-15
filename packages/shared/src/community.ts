@@ -50,6 +50,7 @@ const HINDU: Community[] = [
       'Menoki',
       'Nedungadi',
       'Elayath',
+      'Maniyani Nair',
     ],
   },
   {
